@@ -1,0 +1,86 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+
+# Build output
+/bin/
+/dist/
+/build/
+server
+mcpserver
+sreworker
+
+# Environment files
+.env
+*.env
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# MCP temporary config files
+mcp-config-*.json
+
+# OS-specific files
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# SSH keys
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Coverage reports
+coverage.txt
+coverage.html
+*.coverprofile
+
+# Delve debugger
+__debug_bin
+
+# Air (live reload) temporary files
+tmp/
+
+# Migration lock files
+*.lock
